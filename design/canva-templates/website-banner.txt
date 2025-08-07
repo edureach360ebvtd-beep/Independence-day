@@ -1,0 +1,16 @@
+# Website Banner Canva Template
+
+This is a placeholder for the Canva website banner template file. In a real implementation, this would be a .canva file that can be directly imported into Canva for editing.
+
+Template Structure:
+- Size: 1200 x 400 pixels (standard website banner)
+- Orientation: Horizontal
+- Color Scheme: 
+  * Background: Gradient from Saffron (#ff9933) to Blue (#000080)
+  * Text: White (#ffffff)
+- Elements:
+  * Campaign title prominently displayed
+  * Subtitle: "Celebrating Independence Day 2025"
+  * Indian flag watermark in background
+  * Navigation elements placeholders
+  * Space for school logos or emblems

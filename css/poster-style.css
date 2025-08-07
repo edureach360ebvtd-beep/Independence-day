@@ -1,0 +1,262 @@
+/* Social Media Poster Styles */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap');
+
+:root {
+  --saffron: #ff9933;
+  --white: #ffffff;
+  --green: #138808;
+  --blue: #000080;
+  --light-blue: #3366cc;
+  --dark-blue: #000066;
+}
+
+body {
+  font-family: 'Poppins', sans-serif;
+  background: linear-gradient(135deg, rgba(255,153,51,0.1), rgba(19,136,8,0.1));
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  margin: 0;
+  padding: 20px;
+  box-sizing: border-box;
+}
+
+.poster {
+  width: 1080px;
+  height: 1080px;
+  background: linear-gradient(135deg, var(--blue), var(--dark-blue));
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2);
+  position: relative;
+  overflow: hidden;
+  border-radius: 20px;
+}
+
+.poster-content {
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+  padding: 40px;
+  box-sizing: border-box;
+  position: relative;
+}
+
+.flag-section {
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+.india-flag {
+  width: 100%;
+  max-width: 300px;
+  margin: 0 auto;
+  border: 1px solid #fff;
+}
+
+.saffron {
+  background-color: var(--saffron);
+  height: 30px;
+}
+
+.white {
+  background-color: var(--white);
+  height: 30px;
+}
+
+.green {
+  background-color: var(--green);
+  height: 30px;
+}
+
+.main-content {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  color: var(--white);
+}
+
+.campaign-title {
+  font-size: 4rem;
+  margin: 0;
+  text-transform: uppercase;
+  letter-spacing: 3px;
+  text-shadow: 3px 3px 6px rgba(0, 0, 0, 0.3);
+  background: linear-gradient(to right, var(--saffron), var(--white));
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+  color: transparent;
+}
+
+.campaign-subtitle {
+  font-size: 2.5rem;
+  margin: 10px 0 20px;
+  font-weight: 600;
+  color: var(--saffron);
+  position: relative;
+  display: inline-block;
+}
+
+.campaign-subtitle::after {
+  content: '';
+  position: absolute;
+  bottom: -10px;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 80px;
+  height: 4px;
+  background: linear-gradient(to right, var(--saffron), var(--white), var(--green));
+  border-radius: 2px;
+}
+
+.description {
+  font-size: 1.8rem;
+  margin-bottom: 30px;
+  max-width: 800px;
+  background-color: rgba(255, 255, 255, 0.1);
+  padding: 20px;
+  border-radius: 15px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+}
+
+.quotes {
+  margin: 30px 0;
+}
+
+.quote {
+  font-size: 1.4rem;
+  font-style: italic;
+  margin: 15px 0;
+  max-width: 800px;
+  padding: 20px;
+  background-color: rgba(255, 255, 255, 0.15);
+  border-radius: 15px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+  border-left: 5px solid var(--saffron);
+}
+
+.cta {
+  margin: 30px 0;
+}
+
+.cta p {
+  font-size: 1.3rem;
+  margin: 10px 0;
+}
+
+.website {
+  margin-top: 30px;
+  font-size: 1.5rem;
+  font-weight: 700;
+  background: linear-gradient(135deg, var(--saffron), var(--green));
+  color: var(--white);
+  padding: 15px 30px;
+  border-radius: 30px;
+  display: inline-block;
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.2);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.website:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.3);
+}
+
+.logo-section {
+  text-align: center;
+}
+
+.logo {
+  width: 80px;
+  height: 80px;
+  margin: 0 auto;
+  position: relative;
+}
+
+.book-icon {
+  width: 50px;
+  height: 40px;
+  background-color: var(--white);
+  margin: 0 auto 10px;
+  border-radius: 5px;
+  position: relative;
+}
+
+.book-icon::before {
+  content: "";
+  position: absolute;
+  top: 5px;
+  left: -10px;
+  width: 50px;
+  height: 40px;
+  background-color: var(--white);
+  border-radius: 5px;
+  z-index: -1;
+}
+
+.book-icon::after {
+  content: "";
+  position: absolute;
+  top: 10px;
+  left: -20px;
+  width: 50px;
+  height: 40px;
+  background-color: var(--white);
+  border-radius: 5px;
+  z-index: -2;
+}
+
+.lamp-icon {
+  width: 30px;
+  height: 30px;
+  background-color: var(--saffron);
+  border-radius: 50%;
+  margin: 0 auto;
+  position: relative;
+}
+
+.lamp-icon::before {
+  content: "";
+  position: absolute;
+  top: -20px;
+  left: 12px;
+  width: 6px;
+  height: 20px;
+  background-color: var(--white);
+}
+
+/* Responsive design for smaller screens */
+@media (max-width: 768px) {
+  .poster {
+    width: 100%;
+    height: auto;
+    aspect-ratio: 1/1;
+  }
+  
+  .campaign-title {
+    font-size: 2.5rem;
+  }
+  
+  .campaign-subtitle {
+    font-size: 1.8rem;
+  }
+  
+  .description {
+    font-size: 1.2rem;
+  }
+  
+  .quote {
+    font-size: 1rem;
+  }
+  
+  .cta p {
+    font-size: 1rem;
+  }
+  
+  .website {
+    font-size: 1.2rem;
+  }
+}

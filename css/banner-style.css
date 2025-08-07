@@ -1,0 +1,189 @@
+/* Website Banner Styles */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap');
+
+:root {
+  --saffron: #ff9933;
+  --white: #ffffff;
+  --green: #138808;
+  --blue: #000080;
+  --light-blue: #3366cc;
+}
+
+body {
+  margin: 0;
+  padding: 0;
+  font-family: 'Poppins', sans-serif;
+  background: linear-gradient(135deg, rgba(255,153,51,0.1), rgba(19,136,8,0.1));
+}
+
+.banner {
+  width: 1200px;
+  height: 400px;
+  background: linear-gradient(135deg, var(--blue), #000066);
+  position: relative;
+  overflow: hidden;
+  border-radius: 15px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2);
+}
+
+.banner-content {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  height: 100%;
+  padding: 0 50px;
+  box-sizing: border-box;
+}
+
+.flag-elements {
+  width: 30px;
+  height: 300px;
+}
+
+.saffron-stripe {
+  background-color: var(--saffron);
+  height: 33.33%;
+  width: 100%;
+}
+
+.white-stripe {
+  background-color: var(--white);
+  height: 33.33%;
+  width: 100%;
+  position: relative;
+}
+
+.wheel {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  width: 20px;
+  height: 20px;
+  border: 1px solid #333;
+  border-radius: 50%;
+}
+
+.green-stripe {
+  background-color: var(--green);
+  height: 33.33%;
+  width: 100%;
+}
+
+.text-content {
+  text-align: center;
+  color: var(--white);
+}
+
+.main-title {
+  font-size: 4rem;
+  margin: 0;
+  text-transform: uppercase;
+  letter-spacing: 3px;
+  text-shadow: 3px 3px 6px rgba(0, 0, 0, 0.3);
+  background: linear-gradient(to right, var(--saffron), var(--white));
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+  color: transparent;
+}
+
+.subtitle {
+  font-size: 2.5rem;
+  margin: 10px 0;
+  font-weight: 600;
+  color: var(--saffron);
+  position: relative;
+  display: inline-block;
+}
+
+.subtitle::after {
+  content: '';
+  position: absolute;
+  bottom: -10px;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 80px;
+  height: 4px;
+  background: linear-gradient(to right, var(--saffron), var(--white), var(--green));
+  border-radius: 2px;
+}
+
+.tagline {
+  font-size: 1.5rem;
+  margin: 20px 0;
+  font-style: italic;
+  background-color: rgba(255, 255, 255, 0.1);
+  padding: 15px 25px;
+  border-radius: 30px;
+  display: inline-block;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+}
+
+.date {
+  font-size: 1.2rem;
+  margin: 0;
+  background: linear-gradient(135deg, var(--saffron), var(--green));
+  padding: 12px 25px;
+  border-radius: 30px;
+  display: inline-block;
+  font-weight: 600;
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.2);
+}
+
+.icons {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 20px;
+}
+
+.book-icon {
+  width: 60px;
+  height: 50px;
+  background-color: var(--white);
+  border-radius: 5px;
+  position: relative;
+}
+
+.book-icon::before {
+  content: "";
+  position: absolute;
+  top: 5px;
+  left: -15px;
+  width: 60px;
+  height: 50px;
+  background-color: var(--white);
+  border-radius: 5px;
+  z-index: -1;
+}
+
+.book-icon::after {
+  content: "";
+  position: absolute;
+  top: 10px;
+  left: -30px;
+  width: 60px;
+  height: 50px;
+  background-color: var(--white);
+  border-radius: 5px;
+  z-index: -2;
+}
+
+.lamp-icon {
+  width: 40px;
+  height: 40px;
+  background-color: var(--saffron);
+  border-radius: 50%;
+  position: relative;
+}
+
+.lamp-icon::before {
+  content: "";
+  position: absolute;
+  top: -25px;
+  left: 17px;
+  width: 6px;
+  height: 25px;
+  background-color: var(--white);
+}

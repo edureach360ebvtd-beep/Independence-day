@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Video Gallery | Shiksha Ke Sipahi</title>
+    <link rel="stylesheet" href="../css/gallery-style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <header>
+        <div class="header-content">
+            <h1>Shiksha Ke Sipahi: Meri Soch, Mera Sankalp</h1>
+            <h2>Video Gallery</h2>
+            <p>Inspiring voices from educators and students across India</p>
+        </div>
+    </header>
+
+    <main>
+        <section class="gallery-section">
+            <div class="container">
+                <div class="section-header">
+                    <h2>Video Gallery</h2>
+                    <p>Inspiring voices from educators and students across India</p>
+                </div>
+                
+                <div class="filter-controls">
+                    <button class="filter-btn active" data-filter="all">All Videos</button>
+                    <button class="filter-btn" data-filter="teachers">Teachers</button>
+                    <button class="filter-btn" data-filter="students">Students</button>
+                </div>
+                
+                <div class="featured-video">
+                    <h3>Featured Video</h3>
+                    <div class="video-card" data-type="teachers">
+                        <div class="video-thumbnail">
+                            <img src="../assets/placeholder-video.jpg" alt="Teacher Video">
+                            <div class="play-icon">▶</div>
+                        </div>
+                        <div class="video-info">
+                            <h3>Priya Sharma</h3>
+                            <p>Delhi Public School</p>
+                            <p class="video-description">My vision for education in free India</p>
+                        </div>
+                        <div class="video-actions">
+                            <button class="like-btn" data-video-id="1">
+                                <span class="heart">❤️</span>
+                                <span class="like-count">0</span>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="video-container">
+                    <h3>Celebrating Independence Day 2025</h3>
+                    <p>Watch our campaign video to understand the vision and mission of Shiksha Ke Sipahi</p>
+                    <iframe width="560" height="315" src="https://www.youtube.com/embed/XJC5WB2Bwrc?autoplay=1&mute=1" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+                </div>
+                
+                <div class="video-grid" id="video-grid">
+                    <!-- Videos will be dynamically inserted here -->
+                    
+                    <div class="video-card" data-type="students">
+                        <div class="video-thumbnail">
+                            <img src="../assets/placeholder-video.jpg" alt="Student Video">
+                            <div class="play-icon">▶</div>
+                        </div>
+                        <div class="video-info">
+                            <h3>Amit Verma</h3>
+                            <p>Delhi Public School, 8th Grade</p>
+                            <p class="video-description">What freedom means to me</p>
+                        </div>
+                        <div class="video-actions">
+                            <button class="like-btn" data-video-id="2">
+                                <span class="heart">❤️</span>
+                                <span class="like-count">0</span>
+                            </button>
+                        </div>
+                    </div>
+                    
+                    <div class="video-card" data-type="teachers">
+                        <div class="video-thumbnail">
+                            <img src="../assets/placeholder-video.jpg" alt="Teacher Video">
+                            <div class="play-icon">▶</div>
+                        </div>
+                        <div class="video-info">
+                            <h3>Rajesh Kumar</h3>
+                            <p>Kendriya Vidyalaya</p>
+                            <p class="video-description">My commitment to making math enjoyable</p>
+                        </div>
+                        <div class="video-actions">
+                            <button class="like-btn" data-video-id="3">
+                                <span class="heart">❤️</span>
+                                <span class="like-count">0</span>
+                            </button>
+                        </div>
+                    </div>
+                    
+                    <div class="video-card" data-type="students">
+                        <div class="video-thumbnail">
+                            <img src="../assets/placeholder-video.jpg" alt="Student Video">
+                            <div class="play-icon">▶</div>
+                        </div>
+                        <div class="video-info">
+                            <h3>Sneha Gupta</h3>
+                            <p>Kendriya Vidyalaya, 10th Grade</p>
+                            <p class="video-description">Letter to our Prime Minister</p>
+                        </div>
+                        <div class="video-actions">
+                            <button class="like-btn" data-video-id="4">
+                                <span class="heart">❤️</span>
+                                <span class="like-count">0</span>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="container">
+            <p>Celebrating Independence Day 2025 | Empowering Educators and Students</p>
+        </div>
+    </footer>
+
+    <script src="../js/video-gallery.js"></script>
+</body>
+</html>

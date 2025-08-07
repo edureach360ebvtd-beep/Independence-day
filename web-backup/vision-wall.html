@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Vision Wall | Shiksha Ke Sipahi</title>
+    <link rel="stylesheet" href="../css/vision-wall-style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <header>
+        <div class="header-content">
+            <h1>Shiksha Ke Sipahi: Meri Soch, Mera Sankalp</h1>
+            <h2>Vision Wall of Teachers</h2>
+            <p>"Educators of India: My Vision, My Commitment"</p>
+        </div>
+    </header>
+
+    <main>
+        <section class="vision-wall-section">
+            <div class="container">
+                <div class="section-header">
+                    <h2>Our Collective Vision for Free India</h2>
+                    <p>Explore the inspiring visions and commitments from educators across India. Each vision represents a teacher's heartfelt dedication to shaping the future of education in our free nation.</p>
+                </div>
+                
+                <div class="video-container">
+                    <h3>Our Campaign Vision</h3>
+                    <p>Watch our campaign video to understand the mission of Shiksha Ke Sipahi</p>
+                    <iframe width="560" height="315" src="https://www.youtube.com/embed/XJC5WB2Bwrc?autoplay=1&mute=1" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+                </div>
+                
+                <div class="filter-controls">
+                    <button class="filter-btn active" data-filter="all">All Visions</button>
+                    <button class="filter-btn" data-filter="saffron">Saffron Theme</button>
+                    <button class="filter-btn" data-filter="white">White Theme</button>
+                    <button class="filter-btn" data-filter="green">Green Theme</button>
+                </div>
+                
+                <div class="search-container">
+                    <input type="text" id="visionSearch" placeholder="Search visions by teacher name or school...">
+                </div>
+            </div>
+        </section>
+
+        <section class="vision-display">
+            <div class="container">
+                <div class="featured-vision">
+                    <h3>Featured Vision</h3>
+                    <div class="vision-card">
+                        <div class="teacher-photo">
+                            <img src="../assets/placeholder-teacher.jpg" alt="Teacher">
+                        </div>
+                        <div class="teacher-info">
+                            <h3>Teacher Name</h3>
+                            <p>School: School Name</p>
+                            <p>Subject: Subject/Grade</p>
+                        </div>
+                        <div class="vision-content">
+                            <h4>My Vision:</h4>
+                            <p>"To raise learners who are fearless, empathetic, and responsible global citizens."</p>
+                            <h4>My Sankalp:</h4>
+                            <p>"I will create a classroom where every child feels safe to speak, grow, and dream."</p>
+                        </div>
+                        <div class="vision-actions">
+                            <button class="like-btn" data-vision-id="1">
+                                <span class="heart">❤️</span>
+                                <span class="like-count">0</span>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="vision-grid" id="visionGrid">
+                    <!-- Visions will be dynamically added here -->
+                    <div class="vision-card">
+                        <div class="teacher-photo">
+                            <img src="../assets/placeholder-teacher.jpg" alt="Teacher">
+                        </div>
+                        <div class="teacher-info">
+                            <h3>Another Teacher</h3>
+                            <p>School: Another School</p>
+                            <p>Subject: Science</p>
+                        </div>
+                        <div class="vision-content">
+                            <h4>My Vision:</h4>
+                            <p>"To foster critical thinking and creativity in every student."</p>
+                            <h4>My Sankalp:</h4>
+                            <p>"I commit to making learning accessible and enjoyable for all."</p>
+                        </div>
+                        <div class="vision-actions">
+                            <button class="like-btn" data-vision-id="2">
+                                <span class="heart">❤️</span>
+                                <span class="like-count">0</span>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="container">
+            <p>Celebrating Independence Day 2025 | Empowering Educators and Students</p>
+        </div>
+    </footer>
+
+    <script src="../js/vision-wall.js"></script>
+</body>
+</html>

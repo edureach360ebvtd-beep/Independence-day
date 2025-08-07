@@ -1,0 +1,751 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Shiksha Ke Sipahi: Meri Soch, Mera Sankalp | Education Beyond Barriers</title>
+    <meta name="description" content="Join India's largest educational campaign for Independence Day 2025. Teachers and students unite to share visions for free India's education future.">
+    <meta name="keywords" content="education, independence day, teachers, students, India, campaign, vision, commitment">
+    
+    <!-- Enhanced CSS with modern features -->
+    <link rel="stylesheet" href="../css/style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    
+    <!-- Modern UI Libraries -->
+    <script src="https://cdn.jsdelivr.net/npm/particles.js@2.0.0/particles.min.js"></script>
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    
+    <!-- PWA Support -->
+    <link rel="manifest" href="../manifest.json">
+    <meta name="theme-color" content="#ff9933">
+    <link rel="apple-touch-icon" href="../assets/icon-192.png">
+    
+    <!-- Performance optimizations -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+</head>
+<body>
+    <!-- Loading Screen -->
+    <div id="loading-screen" class="loading-screen">
+        <div class="loading-content">
+            <div class="loading-logo">
+                <h2>Shiksha Ke Sipahi</h2>
+                <div class="loading-bar">
+                    <div class="loading-progress"></div>
+                </div>
+            </div>
+        </div>
+    </div>
+    
+    <!-- Background Effects -->
+    <div id="particles-js"></div>
+    
+    <!-- Progress Indicator -->
+    <div class="scroll-progress">
+        <div class="progress-bar"></div>
+    </div>
+    
+    <!-- Navigation -->
+    <nav class="main-nav" id="mainNav">
+        <div class="nav-container">
+            <div class="nav-brand">
+                <span class="brand-text">Shiksha Ke Sipahi</span>
+            </div>
+            <div class="nav-menu" id="navMenu">
+                <a href="#home" class="nav-link active">Home</a>
+                <a href="#about" class="nav-link">About</a>
+                <a href="#participate" class="nav-link">Participate</a>
+                <a href="#features" class="nav-link">Features</a>
+                <a href="#gallery" class="nav-link">Gallery</a>
+                <a href="#contact" class="nav-link">Contact</a>
+            </div>
+            <div class="nav-toggle" id="navToggle">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+    
+    <!-- Hero Section -->
+    <header id="home" class="hero-section">
+        <div class="hero-content" data-aos="fade-up" data-aos-duration="1000">
+            <div class="hero-badge" data-aos="zoom-in" data-aos-delay="200">
+                <span class="badge-text">Independence Day 2025</span>
+            </div>
+            <h1 class="hero-title" data-aos="fade-up" data-aos-delay="400">
+                <span class="title-main">Shiksha Ke Sipahi:</span>
+                <span class="title-sub">Meri Soch, Mera Sankalp</span>
+            </h1>
+            <p class="hero-subtitle" data-aos="fade-up" data-aos-delay="600">
+                Empowering Educators and Students for a Free India<br>
+                <span class="hindi-text">शिक्षा कोई सीमा नहीं है</span>
+            </p>
+            <div class="hero-stats" data-aos="fade-up" data-aos-delay="800">
+                <div class="stat-item">
+                    <span class="stat-number" data-count="1500">0</span>
+                    <span class="stat-label">Teachers Joined</span>
+                </div>
+                <div class="stat-item">
+                    <span class="stat-number" data-count="5000">0</span>
+                    <span class="stat-label">Students Participating</span>
+                </div>
+                <div class="stat-item">
+                    <span class="stat-number" data-count="200">0</span>
+                    <span class="stat-label">Schools Connected</span>
+                </div>
+            </div>
+            <div class="hero-actions" data-aos="fade-up" data-aos-delay="1000">
+                <button class="btn btn-primary btn-large" onclick="scrollToSection('participate')">
+                    <span class="btn-text">Join the Movement</span>
+                    <span class="btn-icon">🚀</span>
+                </button>
+                <button class="btn btn-outline btn-large" onclick="playIntroVideo()">
+                    <span class="btn-text">Watch Video</span>
+                    <span class="btn-icon">▶️</span>
+                </button>
+            </div>
+        </div>
+        <div class="hero-scroll-indicator" data-aos="fade-in" data-aos-delay="1200">
+            <div class="scroll-mouse">
+                <div class="scroll-wheel"></div>
+            </div>
+            <span class="scroll-text">Scroll to explore</span>
+        </div>
+    </header>
+
+    <main>
+        <!-- About Section -->
+        <section id="about" class="about-section">
+            <div class="container">
+                <div class="section-header" data-aos="fade-up">
+                    <span class="section-badge">About the Campaign</span>
+                    <h2>Celebrating Independence Day 2025</h2>
+                    <h3 class="hindi-subtitle">स्वतंत्रता दिवस 2025 का उत्सव</h3>
+                </div>
+                
+                <div class="about-content">
+                    <div class="about-text" data-aos="fade-right">
+                        <div class="text-block">
+                            <h3>Our Mission</h3>
+                            <p>This digital campaign invites teachers and students to express their educational visions and commitments for free India. Share your thoughts, participate in activities, and join our national movement for educational empowerment.</p>
+                        </div>
+                        
+                        <div class="impact-metrics" data-aos="fade-up" data-aos-delay="200">
+                            <div class="metric">
+                                <div class="metric-icon">🎯</div>
+                                <div class="metric-content">
+                                    <h4>Vision</h4>
+                                    <p>Empowering every educator and student</p>
+                                </div>
+                            </div>
+                            <div class="metric">
+                                <div class="metric-icon">🤝</div>
+                                <div class="metric-content">
+                                    <h4>Unity</h4>
+                                    <p>Connecting schools across India</p>
+                                </div>
+                            </div>
+                            <div class="metric">
+                                <div class="metric-icon">🌟</div>
+                                <div class="metric-content">
+                                    <h4>Impact</h4>
+                                    <p>Building tomorrow's India today</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="about-media" data-aos="fade-left">
+                        <div class="video-container" id="mainVideo">
+                            <div class="video-thumbnail" onclick="playMainVideo()">
+                                <img src="https://img.youtube.com/vi/XJC5WB2Bwrc/maxresdefault.jpg" alt="Campaign Video">
+                                <div class="play-button">
+                                    <div class="play-icon"></div>
+                                </div>
+                            </div>
+                            <iframe id="campaignVideo" width="100%" height="315" src="" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen style="display: none;"></iframe>
+                        </div>
+                        
+                        <div class="video-info">
+                            <h4>Campaign Introduction</h4>
+                            <p>Watch our inspiring message about the future of education in free India</p>
+                            <div class="video-stats">
+                                <span class="stat">👀 25K+ views</span>
+                                <span class="stat">❤️ 1.2K likes</span>
+                                <span class="stat">📢 500+ shares</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Participation Section -->
+        <section id="participate" class="participate-section">
+            <div class="container">
+                <div class="section-header" data-aos="fade-up">
+                    <span class="section-badge">Get Involved</span>
+                    <h2>Choose Your Path</h2>
+                    <p>Join thousands of educators and students in shaping India's educational future</p>
+                </div>
+                
+                <div class="participation-options">
+                    <div class="option-card teacher-option" data-aos="fade-up" data-aos-delay="200">
+                        <div class="option-header">
+                            <div class="option-icon">👨‍🏫</div>
+                            <div class="option-badge">For Educators</div>
+                        </div>
+                        <div class="option-content">
+                            <h3>Teachers & Educators</h3>
+                            <p>Share your vision for education in free India and make your commitment (Sankalp) public. Your thoughts will inspire others and be displayed on our Vision Wall.</p>
+                            
+                            <div class="option-features">
+                                <div class="feature">✨ Share your educational vision</div>
+                                <div class="feature">📝 Make public commitment</div>
+                                <div class="feature">🏆 Get featured on Vision Wall</div>
+                                <div class="feature">📜 Receive digital certificate</div>
+                            </div>
+                            
+                            <div class="option-progress">
+                                <div class="progress-info">
+                                    <span>1,247 teachers joined</span>
+                                    <span>83% to goal</span>
+                                </div>
+                                <div class="progress-bar">
+                                    <div class="progress-fill" style="width: 83%"></div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="option-actions">
+                            <button class="btn btn-primary btn-large" onclick="openTeacherForm()">
+                                <span class="btn-text">Share Your Vision</span>
+                                <span class="btn-icon">→</span>
+                            </button>
+                            <button class="btn btn-ghost" onclick="previewTeacherForm()">
+                                <span class="btn-text">Preview Form</span>
+                            </button>
+                        </div>
+                    </div>
+                    
+                    <div class="option-card student-option" data-aos="fade-up" data-aos-delay="400">
+                        <div class="option-header">
+                            <div class="option-icon">👨‍🎓</div>
+                            <div class="option-badge">For Learners</div>
+                        </div>
+                        <div class="option-content">
+                            <h3>Students & Youth</h3>
+                            <p>Express your thoughts on freedom, education, and your dreams for India through writing, art, or video. Participate in our special Independence Day activities.</p>
+                            
+                            <div class="option-features">
+                                <div class="feature">🎨 Multiple expression formats</div>
+                                <div class="feature">📹 Video submissions welcome</div>
+                                <div class="feature">🎪 Special Independence Day activities</div>
+                                <div class="feature">🏅 Recognition and certificates</div>
+                            </div>
+                            
+                            <div class="option-progress">
+                                <div class="progress-info">
+                                    <span>4,892 students participating</span>
+                                    <span>97% to goal</span>
+                                </div>
+                                <div class="progress-bar">
+                                    <div class="progress-fill" style="width: 97%"></div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="option-actions">
+                            <button class="btn btn-primary btn-large" onclick="openStudentForm()">
+                                <span class="btn-text">Express Yourself</span>
+                                <span class="btn-icon">→</span>
+                            </button>
+                            <button class="btn btn-ghost" onclick="previewStudentForm()">
+                                <span class="btn-text">Preview Form</span>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Quick Actions -->
+                <div class="quick-actions" data-aos="fade-up" data-aos-delay="600">
+                    <h3>Quick Actions</h3>
+                    <div class="action-buttons">
+                        <button class="action-btn" onclick="openVisionWall()">
+                            <span class="action-icon">👁️</span>
+                            <span class="action-text">View Vision Wall</span>
+                        </button>
+                        <button class="action-btn" onclick="openFreedomTree()">
+                            <span class="action-icon">🌳</span>
+                            <span class="action-text">Freedom Tree</span>
+                        </button>
+                        <button class="action-btn" onclick="openGallery()">
+                            <span class="action-icon">🎥</span>
+                            <span class="action-text">Video Gallery</span>
+                        </button>
+                        <button class="action-btn" onclick="downloadResources()">
+                            <span class="action-icon">📥</span>
+                            <span class="action-text">Resources</span>
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Interactive Features Section -->
+        <section id="features" class="features-section">
+            <div class="container">
+                <div class="section-header" data-aos="fade-up">
+                    <span class="section-badge">Explore</span>
+                    <h2>Interactive Campaign Features</h2>
+                    <p>Discover powerful tools designed to enhance your campaign experience</p>
+                </div>
+                
+                <div class="features-grid">
+                    <div class="feature-card" data-aos="fade-up" data-aos-delay="100" onclick="openFreedomTree()">
+                        <div class="feature-header">
+                            <div class="feature-icon">🌳</div>
+                            <div class="feature-badge">Interactive</div>
+                        </div>
+                        <div class="feature-content">
+                            <h3>Freedom Tree</h3>
+                            <p>Visualize our collective educational vision through an interactive tree where each branch represents a teacher's commitment</p>
+                            <div class="feature-stats">
+                                <span class="stat">🌿 1,200+ branches</span>
+                                <span class="stat">❤️ 3,400+ likes</span>
+                            </div>
+                        </div>
+                        <div class="feature-actions">
+                            <button class="btn btn-sm">Explore Tree</button>
+                        </div>
+                    </div>
+                    
+                    <div class="feature-card" data-aos="fade-up" data-aos-delay="200" onclick="openVisionWall()">
+                        <div class="feature-header">
+                            <div class="feature-icon">🏛️</div>
+                            <div class="feature-badge">Community</div>
+                        </div>
+                        <div class="feature-content">
+                            <h3>Vision Wall</h3>
+                            <p>Browse through inspiring visions from educators across India. Filter by themes, search, and discover featured content</p>
+                            <div class="feature-stats">
+                                <span class="stat">👥 1,247 visions</span>
+                                <span class="stat">🔍 Advanced search</span>
+                            </div>
+                        </div>
+                        <div class="feature-actions">
+                            <button class="btn btn-sm">View Visions</button>
+                        </div>
+                    </div>
+                    
+                    <div class="feature-card" data-aos="fade-up" data-aos-delay="300" onclick="openGallery()">
+                        <div class="feature-header">
+                            <div class="feature-icon">🎥</div>
+                            <div class="feature-badge">Media</div>
+                        </div>
+                        <div class="feature-content">
+                            <h3>Video Gallery</h3>
+                            <p>Watch inspiring videos from teachers and students sharing their educational journeys and commitments</p>
+                            <div class="feature-stats">
+                                <span class="stat">📹 500+ videos</span>
+                                <span class="stat">⏱️ 10K+ hours watched</span>
+                            </div>
+                        </div>
+                        <div class="feature-actions">
+                            <button class="btn btn-sm">Watch Videos</button>
+                        </div>
+                    </div>
+                    
+                    <div class="feature-card" data-aos="fade-up" data-aos-delay="400" onclick="openQRGenerator()">
+                        <div class="feature-header">
+                            <div class="feature-icon">📱</div>
+                            <div class="feature-badge">Tools</div>
+                        </div>
+                        <div class="feature-content">
+                            <h3>QR Generator</h3>
+                            <p>Create shareable QR codes for certificates, videos, and campaign materials to enhance accessibility</p>
+                            <div class="feature-stats">
+                                <span class="stat">📊 2,000+ codes generated</span>
+                                <span class="stat">📲 Easy sharing</span>
+                            </div>
+                        </div>
+                        <div class="feature-actions">
+                            <button class="btn btn-sm">Generate QR</button>
+                        </div>
+                    </div>
+                    
+                    <div class="feature-card admin-feature" data-aos="fade-up" data-aos-delay="500" onclick="openAdminDashboard()">
+                        <div class="feature-header">
+                            <div class="feature-icon">📊</div>
+                            <div class="feature-badge">Admin</div>
+                        </div>
+                        <div class="feature-content">
+                            <h3>Admin Dashboard</h3>
+                            <p>Comprehensive management tools for campaign administrators. Monitor submissions, export data, and track progress</p>
+                            <div class="feature-stats">
+                                <span class="stat">📈 Real-time analytics</span>
+                                <span class="stat">📥 CSV export</span>
+                            </div>
+                        </div>
+                        <div class="feature-actions">
+                            <button class="btn btn-sm btn-admin">Admin Access</button>
+                        </div>
+                    </div>
+                    
+                    <div class="feature-card" data-aos="fade-up" data-aos-delay="600" onclick="downloadResources()">
+                        <div class="feature-header">
+                            <div class="feature-icon">📚</div>
+                            <div class="feature-badge">Resources</div>
+                        </div>
+                        <div class="feature-content">
+                            <h3>Campaign Kit</h3>
+                            <p>Download comprehensive resources including implementation guides, templates, and promotional materials</p>
+                            <div class="feature-stats">
+                                <span class="stat">📄 50+ documents</span>
+                                <span class="stat">🎨 Design templates</span>
+                            </div>
+                        </div>
+                        <div class="feature-actions">
+                            <button class="btn btn-sm">Download Kit</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        
+        <!-- Gallery Preview Section -->
+        <section id="gallery" class="gallery-preview-section">
+            <div class="container">
+                <div class="section-header" data-aos="fade-up">
+                    <span class="section-badge">Showcase</span>
+                    <h2>Featured Content</h2>
+                    <p>Highlights from our growing community of educators and students</p>
+                </div>
+                
+                <div class="gallery-tabs" data-aos="fade-up" data-aos-delay="200">
+                    <button class="tab-btn active" data-tab="videos">📹 Videos</button>
+                    <button class="tab-btn" data-tab="visions">💭 Visions</button>
+                    <button class="tab-btn" data-tab="certificates">🏆 Certificates</button>
+                </div>
+                
+                <div class="gallery-content">
+                    <div class="tab-content active" id="videos-tab">
+                        <div class="video-grid" data-aos="fade-up" data-aos-delay="300">
+                            <div class="video-item featured">
+                                <div class="video-thumbnail">
+                                    <img src="https://img.youtube.com/vi/XJC5WB2Bwrc/hqdefault.jpg" alt="Featured Video">
+                                    <div class="play-overlay">
+                                        <div class="play-btn"></div>
+                                    </div>
+                                    <div class="video-badge">Featured</div>
+                                </div>
+                                <div class="video-info">
+                                    <h4>Teacher's Vision: Empowering Rural Education</h4>
+                                    <p>Ms. Priya Sharma shares her commitment to transforming rural education in Rajasthan</p>
+                                    <div class="video-meta">
+                                        <span class="views">👀 12K views</span>
+                                        <span class="likes">❤️ 850 likes</span>
+                                    </div>
+                                </div>
+                            </div>
+                            
+                            <div class="video-item">
+                                <div class="video-thumbnail">
+                                    <img src="https://img.youtube.com/vi/dQw4w9WgXcQ/hqdefault.jpg" alt="Student Video">
+                                    <div class="play-overlay">
+                                        <div class="play-btn"></div>
+                                    </div>
+                                </div>
+                                <div class="video-info">
+                                    <h4>Student's Dream: Technology in Education</h4>
+                                    <p>Class 10 student from Delhi shares vision for digital learning</p>
+                                    <div class="video-meta">
+                                        <span class="views">👀 8.5K views</span>
+                                        <span class="likes">❤️ 620 likes</span>
+                                    </div>
+                                </div>
+                            </div>
+                            
+                            <div class="video-item">
+                                <div class="video-thumbnail">
+                                    <img src="https://img.youtube.com/vi/dQw4w9WgXcQ/hqdefault.jpg" alt="School Video">
+                                    <div class="play-overlay">
+                                        <div class="play-btn"></div>
+                                    </div>
+                                </div>
+                                <div class="video-info">
+                                    <h4>School Assembly: Independence Day Celebration</h4>
+                                    <p>Students and teachers celebrate freedom through education</p>
+                                    <div class="video-meta">
+                                        <span class="views">👀 15K views</span>
+                                        <span class="likes">❤️ 1.2K likes</span>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <div class="gallery-actions" data-aos="fade-up" data-aos-delay="400">
+                            <button class="btn btn-outline" onclick="openGallery()">View All Videos</button>
+                        </div>
+                    </div>
+                    
+                    <div class="tab-content" id="visions-tab">
+                        <div class="visions-grid" data-aos="fade-up" data-aos-delay="300">
+                            <div class="vision-card">
+                                <div class="vision-header">
+                                    <div class="teacher-avatar">
+                                        <img src="../assets/placeholder-teacher.jpg" alt="Teacher">
+                                    </div>
+                                    <div class="teacher-info">
+                                        <h4>Rajesh Kumar</h4>
+                                        <p>Mathematics Teacher, Delhi</p>
+                                    </div>
+                                </div>
+                                <div class="vision-content">
+                                    <p>"I envision an India where every child has access to quality education regardless of their background..."</p>
+                                </div>
+                                <div class="vision-actions">
+                                    <button class="like-btn">❤️ 245</button>
+                                    <button class="share-btn">📤 Share</button>
+                                </div>
+                            </div>
+                            
+                            <div class="vision-card">
+                                <div class="vision-header">
+                                    <div class="teacher-avatar">
+                                        <img src="../assets/placeholder-teacher.jpg" alt="Teacher">
+                                    </div>
+                                    <div class="teacher-info">
+                                        <h4>Priya Sharma</h4>
+                                        <p>English Teacher, Mumbai</p>
+                                    </div>
+                                </div>
+                                <div class="vision-content">
+                                    <p>"Education should be a tool for empowerment, not discrimination. Every classroom should be inclusive..."</p>
+                                </div>
+                                <div class="vision-actions">
+                                    <button class="like-btn">❤️ 189</button>
+                                    <button class="share-btn">📤 Share</button>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <div class="gallery-actions" data-aos="fade-up" data-aos-delay="400">
+                            <button class="btn btn-outline" onclick="openVisionWall()">View All Visions</button>
+                        </div>
+                    </div>
+                    
+                    <div class="tab-content" id="certificates-tab">
+                        <div class="certificates-grid" data-aos="fade-up" data-aos-delay="300">
+                            <div class="certificate-preview">
+                                <div class="certificate-image">
+                                    <div class="certificate-content">
+                                        <h4>Certificate of Vision</h4>
+                                        <p>Awarded to educators who share their vision for India's educational future</p>
+                                        <div class="certificate-badge">🏆</div>
+                                    </div>
+                                </div>
+                                <div class="certificate-info">
+                                    <h4>Teacher Certificate</h4>
+                                    <p>1,247 certificates issued</p>
+                                </div>
+                            </div>
+                            
+                            <div class="certificate-preview">
+                                <div class="certificate-image">
+                                    <div class="certificate-content">
+                                        <h4>Certificate of Expression</h4>
+                                        <p>Awarded to students who participate in Independence Day activities</p>
+                                        <div class="certificate-badge">🎓</div>
+                                    </div>
+                                </div>
+                                <div class="certificate-info">
+                                    <h4>Student Certificate</h4>
+                                    <p>4,892 certificates issued</p>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <div class="gallery-actions" data-aos="fade-up" data-aos-delay="400">
+                            <button class="btn btn-outline" onclick="downloadCertificateTemplates()">Download Templates</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+    
+    <!-- Contact/CTA Section -->
+    <section id="contact" class="cta-section">
+        <div class="container">
+            <div class="cta-content" data-aos="fade-up">
+                <div class="cta-header">
+                    <h2>Ready to Make a Difference?</h2>
+                    <p>Join thousands of educators and students in shaping India's educational future</p>
+                </div>
+                
+                <div class="cta-stats" data-aos="fade-up" data-aos-delay="200">
+                    <div class="stat-circle">
+                        <div class="stat-number" data-count="6139">0</div>
+                        <div class="stat-label">Total Participants</div>
+                    </div>
+                    <div class="stat-circle">
+                        <div class="stat-number" data-count="200">0</div>
+                        <div class="stat-label">Schools Connected</div>
+                    </div>
+                    <div class="stat-circle">
+                        <div class="stat-number" data-count="28">0</div>
+                        <div class="stat-label">States Participating</div>
+                    </div>
+                </div>
+                
+                <div class="cta-actions" data-aos="fade-up" data-aos-delay="400">
+                    <button class="btn btn-primary btn-xl" onclick="scrollToSection('participate')">
+                        <span class="btn-text">Start Your Journey</span>
+                        <span class="btn-icon">🚀</span>
+                    </button>
+                    <button class="btn btn-outline btn-xl" onclick="shareOnSocial()">
+                        <span class="btn-text">Share Campaign</span>
+                        <span class="btn-icon">📢</span>
+                    </button>
+                </div>
+                
+                <div class="social-proof" data-aos="fade-up" data-aos-delay="600">
+                    <p>"This campaign has transformed how we think about education in our school"</p>
+                    <div class="testimonial-author">
+                        <strong>Dr. Meera Patel</strong> - Principal, Modern Public School, Ahmedabad
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    
+    <!-- Enhanced Footer -->
+    <footer class="main-footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <div class="footer-brand">
+                        <h3>Shiksha Ke Sipahi</h3>
+                        <p>Empowering educators and students for a free India</p>
+                    </div>
+                    <div class="footer-social">
+                        <a href="#" class="social-link" title="Facebook">📘</a>
+                        <a href="#" class="social-link" title="Twitter">🐦</a>
+                        <a href="#" class="social-link" title="Instagram">📸</a>
+                        <a href="#" class="social-link" title="YouTube">📺</a>
+                        <a href="#" class="social-link" title="LinkedIn">💼</a>
+                    </div>
+                </div>
+                
+                <div class="footer-section">
+                    <h4>Quick Links</h4>
+                    <ul class="footer-links">
+                        <li><a href="#about">About Campaign</a></li>
+                        <li><a href="#participate">Participate</a></li>
+                        <li><a href="#features">Features</a></li>
+                        <li><a href="#gallery">Gallery</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-section">
+                    <h4>For Educators</h4>
+                    <ul class="footer-links">
+                        <li><a href="teacher-form.html">Share Vision</a></li>
+                        <li><a href="vision-wall.html">Vision Wall</a></li>
+                        <li><a href="freedom-tree.html">Freedom Tree</a></li>
+                        <li><a href="../docs/campaign-kit.md">Campaign Kit</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-section">
+                    <h4>For Students</h4>
+                    <ul class="footer-links">
+                        <li><a href="student-form.html">Express Yourself</a></li>
+                        <li><a href="video-gallery.html">Video Gallery</a></li>
+                        <li><a href="qr-generator.html">QR Generator</a></li>
+                        <li><a href="../docs/national-pledge.txt">National Pledge</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-section">
+                    <h4>Resources</h4>
+                    <ul class="footer-links">
+                        <li><a href="admin-dashboard.html">Admin Dashboard</a></li>
+                        <li><a href="../campaign_toolkit/README.md">Campaign Toolkit</a></li>
+                        <li><a href="#" onclick="downloadResources()">Download Kit</a></li>
+                        <li><a href="#" onclick="showSupport()">Support</a></li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <div class="footer-info">
+                    <p>&copy; 2025 Shiksha Ke Sipahi Campaign | Celebrating Independence Day 2025</p>
+                    <p>Empowering Educators and Students | <span class="hindi-text">शिक्षा कोई सीमा नहीं है</span></p>
+                </div>
+                <div class="footer-badge">
+                    <span class="badge">🇮🇳 Made with ❤️ for India</span>
+                </div>
+            </div>
+        </div>
+    </footer>
+    
+    <!-- Notification System -->
+    <div id="notification-container" class="notification-container"></div>
+    
+    <!-- Modal Container -->
+    <div id="modal-container" class="modal-container"></div>
+    
+    <!-- Back to Top Button -->
+    <button id="backToTop" class="back-to-top" onclick="scrollToTop()">
+        <span class="arrow">↑</span>
+    </button>
+    
+    <!-- Enhanced JavaScript -->
+    <script src="../js/main.js"></script>
+    <script>
+        // Initialize AOS animations
+        AOS.init({
+            duration: 800,
+            easing: 'ease-in-out',
+            once: true,
+            offset: 100
+        });
+        
+        // Initialize particles
+        if (typeof particlesJS !== 'undefined') {
+            particlesJS('particles-js', {
+                particles: {
+                    number: { value: 80, density: { enable: true, value_area: 800 } },
+                    color: { value: ['#ff9933', '#138808', '#000080'] },
+                    shape: { type: 'circle' },
+                    opacity: { value: 0.5, random: false },
+                    size: { value: 3, random: true },
+                    line_linked: { enable: true, distance: 150, color: '#ff9933', opacity: 0.4, width: 1 },
+                    move: { enable: true, speed: 2, direction: 'none', random: false, straight: false, out_mode: 'out', bounce: false }
+                },
+                interactivity: {
+                    detect_on: 'canvas',
+                    events: { onhover: { enable: true, mode: 'repulse' }, onclick: { enable: true, mode: 'push' }, resize: true },
+                    modes: { grab: { distance: 400, line_linked: { opacity: 1 } }, bubble: { distance: 400, size: 40, duration: 2, opacity: 8, speed: 3 }, repulse: { distance: 200, duration: 0.4 }, push: { particles_nb: 4 }, remove: { particles_nb: 2 } }
+                },
+                retina_detect: true
+            });
+        }
+        
+        // Remove loading screen after page load
+        window.addEventListener('load', function() {
+            const loadingScreen = document.getElementById('loading-screen');
+            if (loadingScreen) {
+                setTimeout(() => {
+                    loadingScreen.style.opacity = '0';
+                    setTimeout(() => {
+                        loadingScreen.style.display = 'none';
+                    }, 500);
+                }, 1000);
+            }
+        });
+    </script>
+</body>
+</html>

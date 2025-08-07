@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Teacher Vision Submission | Shiksha Ke Sipahi</title>
+    <link rel="stylesheet" href="../css/style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <header>
+        <div class="header-content">
+            <h1>Shiksha Ke Sipahi: Meri Soch, Mera Sankalp</h1>
+            <h2>Teacher Vision Submission</h2>
+            <p>Share your educational vision for a free India</p>
+        </div>
+    </header>
+
+    <main>
+        <section class="form-section">
+            <div class="container">
+                <div class="form-header">
+                    <h2>Share Your Vision</h2>
+                    <p>Contribute to shaping the future of education in a free India</p>
+                </div>
+                
+                <form id="teacher-form" class="submission-form">
+                    <div class="form-group">
+                        <label for="teacher-name">Full Name *</label>
+                        <input type="text" id="teacher-name" name="teacher-name" required>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="school-name">School Name *</label>
+                        <input type="text" id="school-name" name="school-name" required>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="subject">Subject/Grade Taught *</label>
+                        <input type="text" id="subject" name="subject" required>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="vision">My Vision as a Teacher of Free India *</label>
+                        <textarea id="vision" name="vision" rows="5" maxlength="200" placeholder="To raise learners who are fearless, empathetic, and responsible global citizens. (Max 3-4 lines)" required></textarea>
+                        <small class="char-count"><span id="vision-count">0</span>/200 characters</small>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="sankalp">My Sankalp (Commitment) *</label>
+                        <textarea id="sankalp" name="sankalp" rows="5" maxlength="200" placeholder="I will create a classroom where every child feels safe to speak, grow, and dream. (Max 3-4 lines)" required></textarea>
+                        <small class="char-count"><span id="sankalp-count">0</span>/200 characters</small>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="photo">Upload Photo *</label>
+                        <input type="file" id="photo" name="photo" accept="image/*" required>
+                        <small class="file-hint">Please upload a clear, professional photo (JPG, PNG)</small>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="video">Upload Optional Video (1 minute max)</label>
+                        <input type="file" id="video" name="video" accept="video/*">
+                        <small class="file-hint">Share your vision through a short video message</small>
+                    </div>
+                    
+                    <div class="form-actions">
+                        <button type="submit" class="btn">Submit My Vision</button>
+                        <button type="reset" class="btn btn-secondary">Reset Form</button>
+                    </div>
+                </form>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="container">
+            <p>Celebrating Independence Day 2025 | Empowering Educators and Students</p>
+        </div>
+    </footer>
+
+    <script src="../js/form-validation.js"></script>
+</body>
+</html>

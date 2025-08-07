@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Freedom Tree | Shiksha Ke Sipahi</title>
+    <link rel="stylesheet" href="../css/freedom-tree-style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <header>
+        <div class="header-content">
+            <h1>Shiksha Ke Sipahi: Meri Soch, Mera Sankalp</h1>
+            <h2>Freedom Tree</h2>
+            <p>Visualizing Our Collective Educational Vision</p>
+        </div>
+    </header>
+
+    <main>
+        <section class="tree-container">
+            <div class="container">
+                <div class="tree" id="freedomTree">
+                    <div class="trunk"></div>
+                    <div class="branches" id="branchesContainer">
+                        <!-- Branches will be dynamically added here -->
+                    </div>
+                    <div class="growth-animation" id="growthIndicator">
+                        <div class="leaf"></div>
+                        <div class="leaf"></div>
+                        <div class="leaf"></div>
+                    </div>
+                </div>
+                <div class="tree-info">
+                    <div class="section-header">
+                        <h2>Our Growing Vision</h2>
+                        <p>Each branch represents a teacher's vision for education in free India. As more educators participate, our tree grows stronger and taller.</p>
+                    </div>
+                    <div class="stats">
+                        <div class="stat">
+                            <span class="number" id="branchCount">0</span>
+                            <span class="label">Branches</span>
+                        </div>
+                        <div class="stat">
+                            <span class="number" id="teacherCount">0</span>
+                            <span class="label">Teachers</span>
+                        </div>
+                        <div class="stat">
+                            <span class="number" id="schoolCount">0</span>
+                            <span class="label">Schools</span>
+                        </div>
+                    </div>
+                    <div class="seasonal-toggle">
+                        <button class="btn" id="seasonToggle">Switch to Independence Day Theme</button>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="instructions">
+            <div class="container">
+                <div class="section-header">
+                    <h2>How It Works</h2>
+                </div>
+                <div class="instructions-content">
+                    <ol>
+                        <li>Teachers submit their vision and commitment through the campaign form</li>
+                        <li>Each submission creates a new branch on our Freedom Tree</li>
+                        <li>Click on any branch to read the teacher's vision</li>
+                        <li>Hover over branches to see preview of visions</li>
+                    </ol>
+                </div>
+            </div>
+        </section>
+
+        <section class="featured-vision">
+            <div class="container">
+                <div class="section-header">
+                    <h2>Featured Vision</h2>
+                </div>
+                <div class="vision-card" id="featuredVision">
+                    <p>Select a branch to view a teacher's vision here</p>
+                </div>
+                <div class="vision-actions">
+                    <button class="btn like-btn" id="likeBtn">
+                        <span class="heart">❤️</span>
+                        <span class="text">Like this vision</span>
+                        <span class="count">(<span id="likeCount">0</span>)</span>
+                    </button>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="container">
+            <p>Celebrating Independence Day 2025 | Empowering Educators and Students</p>
+        </div>
+    </footer>
+
+    <script src="../js/freedom-tree.js"></script>
+</body>
+</html>

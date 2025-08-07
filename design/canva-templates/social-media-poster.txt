@@ -1,0 +1,18 @@
+# Social Media Poster Canva Template
+
+This is a placeholder for the Canva social media poster template file. In a real implementation, this would be a .canva file that can be directly imported into Canva for editing.
+
+Template Structure:
+- Size: 1080 x 1080 pixels (square for Instagram/Facebook)
+- Color Scheme: 
+  * Background: Gradient from Saffron (#ff9933) to Blue (#000080)
+  * Text: White (#ffffff) with Navy Blue (#000080) accents
+- Elements:
+  * Campaign logo in top center
+  * "Shiksha Ke Sipahi: Meri Soch, Mera Sankalp" main title
+  * Inspirational quote about education and freedom
+  * Indian flag design elements
+  * Call-to-action buttons:
+    - "Share Your Vision"
+    - "View Vision Wall"
+  * Footer with campaign dates (August 10-15, 2025)

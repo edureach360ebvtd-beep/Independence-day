@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Admin Dashboard | Shiksha Ke Sipahi</title>
+    <link rel="stylesheet" href="../css/admin-style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <header>
+        <div class="header-content">
+            <h1>Shiksha Ke Sipahi: Meri Soch, Mera Sankalp</h1>
+            <h2>Admin Dashboard</h2>
+            <p>Manage campaign entries and export data</p>
+        </div>
+    </header>
+
+    <main>
+        <section class="dashboard-section">
+            <div class="container">
+                <div class="section-header">
+                    <h2>Admin Dashboard</h2>
+                    <p>Manage campaign entries and export data</p>
+                </div>
+                
+                <div class="dashboard-actions">
+                    <div class="action-card">
+                        <h3>Data Export</h3>
+                        <div class="export-buttons">
+                            <button id="export-teachers" class="btn primary">Export Teacher Entries (CSV)</button>
+                            <button id="export-students" class="btn primary">Export Student Entries (CSV)</button>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="entry-lists">
+                    <div class="entry-section">
+                        <div class="section-header">
+                            <h3>Teacher Entries</h3>
+                            <p>All teacher vision and commitment submissions</p>
+                        </div>
+                        <div class="table-container">
+                            <table id="teacher-table">
+                                <thead>
+                                    <tr>
+                                        <th>Name</th>
+                                        <th>School</th>
+                                        <th>Subject</th>
+                                        <th>Vision</th>
+                                        <th>Sankalp</th>
+                                        <th>Submission Date</th>
+                                    </tr>
+                                </thead>
+                                <tbody>
+                                    <!-- Teacher entries will be populated here -->
+                                </tbody>
+                            </table>
+                        </div>
+                    </div>
+                    
+                    <div class="entry-section">
+                        <div class="section-header">
+                            <h3>Student Entries</h3>
+                            <p>All student expression submissions</p>
+                        </div>
+                        <div class="table-container">
+                            <table id="student-table">
+                                <thead>
+                                    <tr>
+                                        <th>Name</th>
+                                        <th>School</th>
+                                        <th>Grade</th>
+                                        <th>Expression Type</th>
+                                        <th>Content</th>
+                                        <th>Submission Date</th>
+                                    </tr>
+                                </thead>
+                                <tbody>
+                                    <!-- Student entries will be populated here -->
+                                </tbody>
+                            </table>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="container">
+            <p>Celebrating Independence Day 2025 | Empowering Educators and Students</p>
+        </div>
+    </footer>
+
+    <script src="../js/admin-dashboard.js"></script>
+</body>
+</html>

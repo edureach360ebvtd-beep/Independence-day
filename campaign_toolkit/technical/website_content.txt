@@ -1,0 +1,47 @@
+Website Landing Page Content Structure:
+
+1. Header Section:
+   - Campaign Logo: "Shiksha Ke Sipahi" with tricolor accents
+   - Navigation Menu: Home, About, Participate, Vision Wall, Gallery, Resources
+   - Language Toggle: Hindi/English
+
+2. Hero Section:
+   - Main Title: "Shiksha Ke Sipahi: Meri Soch, Mera Sankalp"
+   - Subtitle: "Celebrating Educational Excellence this Independence Day 2025"
+   - Call-to-Action Buttons: "Share Your Vision" and "View Vision Wall"
+   - Background: Animated tricolor gradient with particle effects
+
+3. Campaign Introduction:
+   - Brief description of the movement
+   - Statistics: 9.7M teachers, 260M students
+   - Key message: "Your vision today becomes India's reality tomorrow"
+
+4. Interactive Features:
+   - Freedom Tree: Click to add your commitment
+   - Vision Wall: Real-time display of commitments
+   - Video Gallery: Campaign highlights and testimonials
+
+5. Participation Section:
+   - Teacher Form: Name, institution, state, vision statement
+   - Student Form: Name, school, grade, commitment
+   - QR Code Generator: For certificate sharing
+
+6. Resources Section:
+   - Downloadable campaign materials
+   - Social media templates
+   - Blog posts and inspirational content
+
+7. Footer Section:
+   - Social media links
+   - Contact information
+   - Hashtags: #ShikshaKeSipahi #MeriSochMeraSankalp
+
+Technical Implementation Details:
+- Deployed on Vercel with GitHub integration
+- Responsive design for all devices
+- Interactive JavaScript elements
+- QR code generation API
+- Form validation and submission handling
+- localStorage for persistent data
+- YouTube video embedding with autoplay
+- Particles.js for background effects

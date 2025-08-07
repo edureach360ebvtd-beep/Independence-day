@@ -1,0 +1,22 @@
+# Student Activity Sheet Canva Template
+
+This is a placeholder for the Canva student activity sheet template file. In a real implementation, this would be a .canva file that can be directly imported into Canva for editing.
+
+Template Structure:
+- Size: A4 (8.27 x 11.69 inches)
+- Orientation: Portrait
+- Color Scheme: 
+  * Background: White (#ffffff)
+  * Headers: Saffron (#ff9933) and Green (#138808)
+  * Accents: Blue (#000080)
+- Elements:
+  * Campaign logo at the top
+  * "My Vision for Free India" title
+  * Space for student name, grade, and school
+  * Prompts for different activities:
+    - Journal Entry: "What does freedom in education mean to you?"
+    - Letter Writing: "Write a letter to our Prime Minister about education"
+    - Art Activity: "Draw your vision of education in free India"
+    - Video Script: "Write a short script for your video message"
+  * Decorative national symbols (flag, Ashoka pillar, etc.)
+  * Submission instructions at the bottom

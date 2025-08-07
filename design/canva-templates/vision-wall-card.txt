@@ -1,0 +1,18 @@
+# Vision Wall Card Canva Template
+
+This is a placeholder for the Canva vision wall card template file. In a real implementation, this would be a .canva file that can be directly imported into Canva for editing.
+
+Template Structure:
+- Size: 300 x 400 pixels (card format)
+- Orientation: Portrait
+- Color Scheme: 
+  * Background: White (#ffffff) with saffron border (#ff9933)
+  * Text: Navy Blue (#000080)
+- Elements:
+  * Teacher photo placeholder (circular frame)
+  * Name and school in bold text
+  * "My Vision" section with decorative divider
+  * Vision statement text box
+  * "My Sankalp" section with decorative divider
+  * Sankalp statement text box
+  * Small Indian flag icon in corner

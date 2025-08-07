@@ -1,0 +1,27 @@
+# Certificate of Vision Canva Template
+
+This is a placeholder for the Canva certificate template file. In a real implementation, this would be a .canva file that can be directly imported into Canva for editing.
+
+Template Structure:
+- Size: A4 (8.27 x 11.69 inches)
+- Orientation: Portrait
+- Color Scheme: 
+  * Background: White (#ffffff)
+  * Border: Saffron (#ff9933) and Green (#138808)
+  * Text: Navy Blue (#000080)
+- Elements:
+  * Indian flag emblem at the top
+  * "Certificate of Vision" title in large font
+  * "This is to certify that" subtitle
+  * Placeholder for teacher photo
+  * Text boxes for:
+    - Teacher Name
+    - School Name
+    - Subject/Grade
+    - Vision Statement
+    - Sankalp (Commitment)
+    - Date
+  * Signature lines for:
+    - Teacher
+    - Principal
+    * Campaign Coordinator

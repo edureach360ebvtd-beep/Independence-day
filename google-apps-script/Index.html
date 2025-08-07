@@ -1,0 +1,446 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <base target="_top">
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Shiksha Ke Sipahi: Meri Soch, Mera Sankalp</title>
+    <style>
+      /* Modern, interactive design with patriotic colors */
+      :root {
+        --saffron: #FF9933;
+        --white: #FFFFFF;
+        --green: #138808;
+        --blue: #000080;
+        --light-blue: #3366cc;
+        --dark-blue: #000066;
+        --transition-speed: 0.3s;
+        --card-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+        --button-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+      }
+      
+      body {
+        font-family: 'Poppins', sans-serif;
+        margin: 0;
+        padding: 0;
+        background: linear-gradient(135deg, rgba(255, 153, 51, 0.1), rgba(19, 136, 8, 0.1));
+        color: #333;
+        line-height: 1.6;
+      }
+      
+      .header {
+        background: linear-gradient(135deg, var(--blue), var(--dark-blue));
+        color: var(--white);
+        padding: 3rem 2rem;
+        text-align: center;
+        box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+        position: relative;
+        overflow: hidden;
+      }
+      
+      .header::before {
+        content: "";
+        position: absolute;
+        top: -50%;
+        left: -50%;
+        width: 200%;
+        height: 200%;
+        background: radial-gradient(circle, rgba(255,255,255,0.2) 0%, rgba(255,255,255,0) 70%);
+        animation: rotate 20s linear infinite;
+        z-index: 0;
+      }
+      
+      @keyframes rotate {
+        from { transform: rotate(0deg); }
+        to { transform: rotate(360deg); }
+      }
+      
+      .header h1 {
+        margin: 0;
+        font-size: 3rem;
+        position: relative;
+        z-index: 1;
+        text-shadow: 2px 2px 4px rgba(0,0,0,0.2);
+        letter-spacing: 1px;
+        background: linear-gradient(to right, var(--saffron), var(--white));
+        -webkit-background-clip: text;
+        -webkit-text-fill-color: transparent;
+        background-clip: text;
+        color: transparent;
+      }
+      
+      .tagline {
+        font-size: 1.5rem;
+        margin-top: 1rem;
+        position: relative;
+        z-index: 1;
+        color: var(--saffron);
+        font-weight: 500;
+      }
+      
+      .container {
+        max-width: 1200px;
+        margin: 2rem auto;
+        padding: 0 1rem;
+      }
+      
+      .card-container {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+        gap: 2rem;
+        margin-top: 2rem;
+      }
+      
+      .card {
+        background: linear-gradient(135deg, rgba(255, 255, 255, 0.9), rgba(240, 240, 240, 0.9));
+        border-radius: 15px;
+        box-shadow: var(--card-shadow);
+        padding: 2.5rem;
+        text-align: center;
+        transition: all var(--transition-speed) ease;
+        position: relative;
+        overflow: hidden;
+        border: 2px solid rgba(0, 0, 128, 0.1);
+      }
+      
+      .card:hover {
+        transform: translateY(-10px);
+        box-shadow: 0 10px 25px rgba(0,0,0,0.2);
+      }
+      
+      .card::before {
+        content: "";
+        position: absolute;
+        top: 0;
+        left: 0;
+        width: 100%;
+        height: 5px;
+        background: linear-gradient(to right, var(--saffron), var(--white), var(--green));
+      }
+      
+      .card h2 {
+        color: var(--blue);
+        margin-top: 0;
+        font-size: 2rem;
+        font-weight: 600;
+        position: relative;
+        display: inline-block;
+        padding-bottom: 0.5rem;
+      }
+      
+      .card h2::after {
+        content: "";
+        position: absolute;
+        bottom: 0;
+        left: 50%;
+        transform: translateX(-50%);
+        width: 50px;
+        height: 3px;
+        background: linear-gradient(to right, var(--saffron), var(--white), var(--green));
+        border-radius: 2px;
+      }
+      
+      .card p {
+        color: #666;
+        font-size: 1rem;
+      }
+      
+      .btn {
+        background: linear-gradient(135deg, var(--blue), var(--dark-blue));
+        color: var(--white);
+        border: none;
+        padding: 15px 30px;
+        font-size: 1.1rem;
+        border-radius: 30px;
+        cursor: pointer;
+        transition: all var(--transition-speed) ease;
+        font-weight: 600;
+        box-shadow: var(--button-shadow);
+        margin-top: 1.5rem;
+        letter-spacing: 0.5px;
+      }
+      
+      .btn:hover {
+        transform: scale(1.05);
+        box-shadow: 0 6px 15px rgba(0,0,0,0.2);
+      }
+      
+      .features {
+        background: linear-gradient(135deg, rgba(255, 255, 255, 0.7), rgba(240, 240, 240, 0.7));
+        padding: 3rem 2rem;
+        margin-top: 3rem;
+        border-radius: 15px;
+        box-shadow: var(--card-shadow);
+        border: 2px solid rgba(0, 0, 128, 0.1);
+      }
+      
+      .features h2 {
+        text-align: center;
+        color: var(--dark-blue);
+      }
+      
+      .feature-grid {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+        gap: 1.5rem;
+        margin-top: 1.5rem;
+      }
+      
+      .feature-item {
+        text-align: center;
+        padding: 2rem;
+        background: linear-gradient(135deg, rgba(255, 255, 255, 0.9), rgba(240, 240, 240, 0.9));
+        border-radius: 15px;
+        box-shadow: var(--card-shadow);
+        transition: all var(--transition-speed) ease;
+        border: 1px solid rgba(0, 0, 128, 0.05);
+      }
+      
+      .feature-item:hover {
+        transform: scale(1.03);
+      }
+      
+      .feature-icon {
+        font-size: 3rem;
+        color: var(--blue);
+        margin-bottom: 1.5rem;
+        background: linear-gradient(to right, var(--saffron), var(--blue));
+        -webkit-background-clip: text;
+        -webkit-text-fill-color: transparent;
+        background-clip: text;
+        color: transparent;
+      }
+      
+      .video-section {
+        background: linear-gradient(135deg, rgba(255, 255, 255, 0.9), rgba(240, 240, 240, 0.9));
+        padding: 3rem 2rem;
+        margin-top: 3rem;
+        border-radius: 15px;
+        box-shadow: var(--card-shadow);
+        text-align: center;
+        border: 2px solid rgba(0, 0, 128, 0.1);
+        max-width: 1200px;
+        margin-left: auto;
+        margin-right: auto;
+      }
+      
+      .video-section h2 {
+        color: var(--blue);
+        font-size: 2.5rem;
+        margin-bottom: 1.5rem;
+        position: relative;
+        display: inline-block;
+        padding-bottom: 1rem;
+        font-weight: 600;
+      }
+      
+      .video-section h2::after {
+        content: "";
+        position: absolute;
+        bottom: 0;
+        left: 50%;
+        transform: translateX(-50%);
+        width: 80px;
+        height: 4px;
+        background: linear-gradient(to right, var(--saffron), var(--white), var(--green));
+        border-radius: 2px;
+      }
+      
+      .video-section p {
+        font-size: 1.2rem;
+        color: #666;
+        max-width: 800px;
+        margin: 0 auto 2rem;
+        line-height: 1.8;
+      }
+      
+      .video-container {
+        display: flex;
+        justify-content: center;
+        margin-top: 2rem;
+      }
+      
+      .video-container iframe {
+        border-radius: 15px;
+        box-shadow: 0 10px 30px rgba(0, 0, 0, 0.15);
+        max-width: 100%;
+        height: auto;
+        aspect-ratio: 16/9;
+        width: 100%;
+      }
+      
+      /* Responsive design for video section */
+      @media screen and (max-width: 768px) {
+        .video-section {
+          padding: 2rem 1rem;
+          margin-top: 2rem;
+        }
+        
+        .video-section h2 {
+          font-size: 2rem;
+        }
+        
+        .video-section p {
+          font-size: 1rem;
+        }
+        
+        .video-container iframe {
+          border-radius: 10px;
+          box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+        }
+      }
+      
+      @media screen and (max-width: 480px) {
+        .video-section {
+          padding: 1.5rem 0.5rem;
+          margin-top: 1.5rem;
+        }
+        
+        .video-section h2 {
+          font-size: 1.8rem;
+        }
+        
+        .video-container {
+          margin-top: 1rem;
+        }
+        
+        .video-container iframe {
+          border-radius: 8px;
+          box-shadow: 0 3px 10px rgba(0, 0, 0, 0.1);
+        }
+      }
+      
+      .footer {
+        background: linear-gradient(135deg, var(--dark-blue), var(--blue));
+        color: var(--white);
+        text-align: center;
+        padding: 2.5rem;
+        margin-top: 4rem;
+        box-shadow: 0 -5px 15px rgba(0, 0, 0, 0.1);
+      }
+      
+      /* Particle effect container */
+      #particles-js {
+        position: absolute;
+        width: 100%;
+        height: 100%;
+        top: 0;
+        left: 0;
+        z-index: 0;
+      }
+      
+      .header-content {
+        position: relative;
+        z-index: 1;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="header">
+      <div id="particles-js"></div>
+      <div class="header-content">
+        <h1>Shiksha Ke Sipahi: Meri Soch, Mera Sankalp</h1>
+        <div class="tagline">Empowering Educators and Students for a Free India</div>
+      </div>
+    </div>
+    
+    <div class="container">
+      <div class="card-container">
+        <div class="card">
+          <h2>For Teachers</h2>
+          <p>Share your vision for education in free India and make your commitment (Sankalp) public. Your thoughts will inspire others and be displayed on our Vision Wall.</p>
+          <button class="btn" onclick="location.href='?page=teacherForm'">Share Your Vision</button>
+        </div>
+        
+        <div class="card">
+          <h2>For Students</h2>
+          <p>Express your thoughts on freedom, education, and your dreams for India through writing, art, or video. Participate in our special Independence Day activities.</p>
+          <button class="btn" onclick="location.href='?page=studentForm'">Express Yourself</button>
+        </div>
+        
+        <div class="card">
+          <h2>Vision Wall</h2>
+          <p>Explore the inspiring visions and commitments of educators across the nation. See how our collective thoughts shape the future of education.</p>
+          <button class="btn" onclick="location.href='?page=visionWall'">View Visions</button>
+        </div>
+      </div>
+      
+      <div class="video-section">
+        <h2>Celebrating Independence Day 2025</h2>
+        <p>This digital campaign invites teachers and students to express their educational visions and commitments for free India. Share your thoughts, participate in activities, and join our national movement for educational empowerment.</p>
+        <div class="video-container">
+          <iframe width="560" height="315" src="https://www.youtube.com/embed/XJC5WB2Bwrc?autoplay=1&mute=1" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+        </div>
+      </div>
+      
+      <div class="features">
+        <h2>Campaign Features</h2>
+        <div class="feature-grid">
+          <div class="feature-item">
+            <div class="feature-icon">🌳</div>
+            <h3>Freedom Tree</h3>
+            <p>Interactive visualization of teacher visions</p>
+          </div>
+          
+          <div class="feature-item">
+            <div class="feature-icon">🎫</div>
+            <h3>Certificates</h3>
+            <p>Digital certificates for all participants</p>
+          </div>
+          
+          <div class="feature-item">
+            <div class="feature-icon">📊</div>
+            <h3>Admin Dashboard</h3>
+            <p>Manage submissions and export data</p>
+          </div>
+          
+          <div class="feature-item">
+            <div class="feature-icon">📱</div>
+            <h3>QR Codes</h3>
+            <p>Generate shareable QR codes for certificates</p>
+          </div>
+        </div>
+      </div>
+    </div>
+    
+    <div class="footer">
+      <p>Shiksha Ke Sipahi Campaign | Independence Day 2025</p>
+      <p>Empowering educators and students to express their vision for free India</p>
+    </div>
+    
+    <!-- Include particles.js for background effects -->
+    <script src="https://cdn.jsdelivr.net/npm/particles.js@2.0.0/particles.min.js"></script>
+    <script>
+      // Initialize particles.js for interactive background
+      particlesJS.load('particles-js', 'https://raw.githubusercontent.com/VincentGarreau/particles.js/master/demo/particles.json', function() {
+        console.log('particles.js loaded - callback');
+      });
+      
+      // Add some interactive elements
+      document.addEventListener('DOMContentLoaded', function() {
+        // Add hover effects to cards
+        const cards = document.querySelectorAll('.card');
+        cards.forEach(card => {
+          card.addEventListener('mouseenter', function() {
+            this.style.backgroundColor = '#f0f8ff';
+          });
+          
+          card.addEventListener('mouseleave', function() {
+            this.style.backgroundColor = 'white';
+          });
+        });
+        
+        // Add interactive effects to feature items
+        const features = document.querySelectorAll('.feature-item');
+        features.forEach(feature => {
+          feature.addEventListener('click', function() {
+            this.style.transform = 'scale(0.95)';
+            setTimeout(() => {
+              this.style.transform = 'scale(1.03)';
+            }, 100);
+          });
+        });
+      });
+    </script>
+  </body>
+</html>
